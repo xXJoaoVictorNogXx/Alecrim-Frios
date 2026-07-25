@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🧀 Alecrim Frios — Catálogo Digital
 
-## Getting Started
+Um catálogo digital moderno, elegante e mobile-first desenvolvido para a **Alecrim Frios**, focado no segmento de charcutaria e frios especiais. O projeto permite aos clientes navegar de forma prática pelos produtos, visualizar detalhes, categorias e montar pedidos diretamente via WhatsApp.
 
-First, run the development server:
+---
 
-```bash
+## 📱 Funcionalidades
+
+- **Catálogo de Produtos:** Listagem dinâmica organizada por categorias (queijos, embutidos, tábuas, etc.).
+- **Página de Detalhes:** Visualização individual do produto com descrição, preços, variações/pesos e fotos.
+- **Design Mobile-First:** Experiência de navegação fluida otimizada prioritariamente para smartphones.
+- **Busca e Filtros:** Pesquisa rápida de produtos por nome ou categoria.
+- **Integração via WhatsApp:** Botão direto para finalizar a seleção ou tirar dúvidas com o atendimento.
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+- **Framework:** [Next.js](https://nextjs.org/) (App Router)
+- **Biblioteca Front-End:** [React](https://react.dev/)
+- **Linguagem:** [TypeScript](https://www.typescriptlang.org/)
+- **Estilização:** [Tailwind CSS](https://tailwindcss.com/)
+- **Ícones:** [Lucide React](https://lucide.dev/)
+
+---
+
+## 🔧 Como Executar o Projeto Localmente
+
+### Pré-requisitos
+
+- **Node.js** (v18 ou superior)
+- Gerenciador de pacotes (**npm**, **pnpm** ou **yarn**)
+
+### Passo a Passo
+
+1. **Clone o repositório:**
+   ```bash
+   git clone [https://github.com/seu-usuario/alecrim-frios.git](https://github.com/seu-usuario/alecrim-frios.git)
+   cd alecrim-frios
+Instale as dependências:
+
+Bash
+npm install
+Configure as Variáveis de Ambiente (se aplicável):
+Crie um arquivo .env.local na raiz do projeto com base no .env.example:
+
+Snippet de código
+NEXT_PUBLIC_WHATSAPP_NUMBER=55989XXXXXXXX
+Execute o servidor de desenvolvimento:
+
+Bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Abra http://localhost:3000 no seu navegador.
